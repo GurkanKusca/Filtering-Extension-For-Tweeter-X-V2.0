@@ -1,0 +1,1 @@
+For using with your own computer execute the tetsTorch.py in a compiler then open chrome extensions in developer mod then add this whole folder. After this procces only thing user has to do is add filters.As mentioned in the first version of thsi project I published the second version but it is not good either.So 3rd version will be solving all isiues as well
